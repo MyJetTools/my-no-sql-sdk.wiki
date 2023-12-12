@@ -90,3 +90,7 @@ fn test_serialize_deserialize_case_2() {
 }
 
 ```
+
+
+## UnitTests
+https://github.com/MyJetTools/my-no-sql-sdk/tree/main/my-no-sql-tests/src/macros_tests
